@@ -1,0 +1,16 @@
+checklist = ["Exercise", "Study Python", "puja","Read Book"]
+
+completed_tasks = []
+incomplete_tasks = []
+
+# Suppose these are the tasks you completed
+finished = ["Exercise", "Study Python","puja"]
+
+for task in checklist:
+    if task in finished:
+        completed_tasks.append(task)
+    else:
+        incomplete_tasks.append(task)
+
+print("Completed Tasks:", completed_tasks)
+print("Incomplete Tasks:", incomplete_tasks)
